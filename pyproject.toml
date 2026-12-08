@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ar-domain-check"
+version = "0.1.0"
+description = "Tells you if a .ar domain is really free: registry whois plus the registry's checker, AVAILABLE only when both agree."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "Kilazi"}]
+requires-python = ">=3.8"
+classifiers = ["Programming Language :: Python :: 3", "Environment :: Console", "Topic :: Internet :: Name Service (DNS)"]
+
+[project.urls]
+Homepage = "https://kilazi.com/wiki/ar-domain-check/"
+Source = "https://github.com/kilazi/ar-domain-check"
+
+[project.scripts]
+ar-domain-check = "ar_domain_check:main"
+
+[tool.setuptools]
+py-modules = ["ar_domain_check"]
